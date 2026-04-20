@@ -1,0 +1,6 @@
+{
+  "name": "顯微鏡測量工具 (Microscope Metrology Tool)",
+  "description": "具備物理光學換算、比例尺設定與數位縮放功能的專業顯微鏡測量應用程式。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
